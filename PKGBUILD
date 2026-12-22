@@ -132,7 +132,7 @@ package(){
 	install -vDm644 build/package.json -t "${pkgdir}/usr/lib/${pkgname}"
 	install -vDm755 build/desktop_proxy -t "${pkgdir}/usr/lib/${pkgname}"
 	install -vDm755 desktop_native/target/release/libprocess_isolation.so -t "${pkgdir}/usr/lib/${pkgname}"
-	cp -vr dist/linux-unpacked/resources/app.asar.unpacked -t "${pkgdir}/usr/lib/${pkgname}"
+	cp -vR dist/linux-unpacked/resources/app.asar.unpacked -t "${pkgdir}/usr/lib/${pkgname}"
 
 	for i in 16 32 64 128 256 512 1024; do
 		install -vDm644 resources/icons/${i}x${i}.png "${pkgdir}/usr/share/icons/hicolor/${i}x${i}/apps/${pkgname}.png"
