@@ -1,7 +1,7 @@
 pkgbase = bitwarden
 	pkgdesc = A secure and free password manager for all of your devices
-	pkgver = 2026.8.0
-	pkgrel = 2
+	pkgver = 2026.11.2
+	pkgrel = 1
 	url = https://github.com/bitwarden/clients/tree/main/apps/desktop
 	arch = x86_64
 	license = GPL-3.0-only
@@ -14,13 +14,13 @@ pkgbase = bitwarden
 	makedepends = jq
 	makedepends = rust
 	makedepends = fdupes
-	depends = electron43
+	depends = electron45
 	depends = libnotify
 	depends = org.freedesktop.secrets
 	depends = libxtst
 	depends = libxss
 	depends = libnss_nis
-	source = bitwarden::git+https://github.com/bitwarden/clients.git#tag=desktop-v2026.8.0
+	source = bitwarden::git+https://github.com/bitwarden/clients.git#tag=desktop-v2026.11.2
 	source = messaging.main.ts.patch
 	source = nativelib.patch
 	source = native-messaging.main.ts.patch
@@ -28,12 +28,12 @@ pkgbase = bitwarden
 	source = remove-unnecessary-deps.patch
 	source = bitwarden.sh
 	source = bitwarden.desktop
-	sha512sums = 706a2023b67512e9d07b0710ae27b128b3778cfdf4a9e5643d14e8f676d4a267ec2a791301eb2f631310af505e39144a0ed8a67a4bd85c692190d987a73c40b1
+	sha512sums = SKIP
 	sha512sums = a04cd8bad95e5b8f9f04c9e6b4f4de8b249fa29037d70e9191d150dce4cead95ec0863081415bbd1f0f534657aa41c25eb82386ba5a8e998737325ea84682c7c
-	sha512sums = 0a769e138c54c7600d72e66e832af43bc7157682a995a08ec0c343909fe5b7cae4a7d547507807320f783af8e282ddc16cacec19f66cc5a029cfc6c2e1cc7468
-	sha512sums = 878b2189b21f1c1d054f57c6096a11dc15a855346c897176575e6ad11db7a24d44176ec94bfa8ab7fb7e1f9b8f60d03ff4c41c5c3dfe062159447dd0e2f674f5
-	sha512sums = e32d7b2d2149dc40a5e9be541126066ad04bc91e2e1639b7f9c021ff6f370713b6c555fa007331acdbd46dc02ce951d4644d0236357993fe6d6650d342c155ce
-	sha512sums = 234672ba976bad52fd8a903d1bd768dc475e40e6414720fe341d65a278cb1053266c41753504b03a5ff9c2788a3ecb200bad7f4319cf2f89aff1f2d97e35b700
+	sha512sums = a0db8c8461039763d3a8fb71b34e2bd816002aa3d5d2e5b4fd26268a1b80076f96d954206a69f46c6fc3cd11f8770a1bdf189a5bad6a666a290eb214c3a7daa8
+	sha512sums = 5a5623f5acba3b26db2914d36cd6d4bfc54b927eae5134b1e0c346bc2d2a4e71b8e86058f4a079d793c9eaeb5f2bdccc3290ce112de653cfa05ab42c57ad8d22
+	sha512sums = 7d81d557c4eef70843bba41aa1fbde33800c3e892a24d698bb67b170acbade6184c7705e6396a419f144807110e161f98f140527b3d9874eb3a602a391644516
+	sha512sums = 33dcc32da861c267ec5bcd29b9f953401376d3ad03c1a08b9b0d1e63e667c71af799e92c1d507c00867b90f9d569515951ec48ec27edb974f9980b040012afeb
 	sha512sums = 00af9f1b0318aed814dfb38ea03bba3af47c80131a184b0ca1835c0ce0a55ebae3058ffea430ff29d720217283feb2c734874bb82a08e4b87223613c314d32dd
 	sha512sums = ccd3f085f54c627a393c79f257379129af90b9f04bc74c5125efd5c4eadc9a25383ce0e444431140b3cf955987e90c44b514b73a8f34f258122d197fd91c1340
 

@@ -1,8 +1,8 @@
 diff --git a/apps/desktop/src/main/native-messaging.main.ts b/apps/desktop/src/main/native-messaging.main.ts
-index 0fb1e75b8b7..5927bf6c2a7 100644
+index f5c9032..28c082b 100644
 --- a/apps/desktop/src/main/native-messaging.main.ts
 +++ b/apps/desktop/src/main/native-messaging.main.ts
-@@ -542,26 +542,7 @@ export class NativeMessagingMain {
+@@ -695,26 +695,7 @@ export class NativeMessagingMain {
    }
  
    private binaryPath() {
@@ -29,4 +29,4 @@ index 0fb1e75b8b7..5927bf6c2a7 100644
 +    return "/usr/lib/bitwarden/desktop_proxy";
    }
  
-   private homedir() {
+   /**

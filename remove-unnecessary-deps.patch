@@ -1,5 +1,5 @@
 diff --git a/apps/desktop/desktop_native/napi/package.json b/apps/desktop/desktop_native/napi/package.json
-index 3b103884107..67e9f026fbd 100644
+index 334b44a..e223546 100644
 --- a/apps/desktop/desktop_native/napi/package.json
 +++ b/apps/desktop/desktop_native/napi/package.json
 @@ -8,9 +8,6 @@
@@ -13,7 +13,7 @@ index 3b103884107..67e9f026fbd 100644
      "binaryName": "desktop_napi",
      "targets": [
 diff --git a/apps/desktop/electron-builder.json b/apps/desktop/electron-builder.json
-index 2578912f4b7..fc97ec8538b 100644
+index f99fcc6..66cab86 100644
 --- a/apps/desktop/electron-builder.json
 +++ b/apps/desktop/electron-builder.json
 @@ -12,9 +12,6 @@
@@ -23,10 +23,10 @@ index 2578912f4b7..fc97ec8538b 100644
 -  "afterSign": "scripts/after-sign.js",
 -  "afterPack": "scripts/after-pack.js",
 -  "beforePack": "scripts/before-pack.js",
+   "appxManifestCreated": "scripts/appx-manifest-created.js",
    "files": [
      "!node_modules/@bitwarden/desktop-napi/scripts",
-     "!node_modules/@bitwarden/desktop-napi/src",
-@@ -126,16 +123,6 @@
+@@ -132,16 +129,6 @@
    "linux": {
      "category": "Utility",
      "synopsis": "A secure and free password manager for all of your devices.",

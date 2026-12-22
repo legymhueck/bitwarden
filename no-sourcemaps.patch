@@ -1,24 +1,25 @@
 diff --git a/apps/desktop/webpack.base.js b/apps/desktop/webpack.base.js
-index 69a59f4f8d1..a1a07f4c956 100644
+index 9283b02..7e4c447 100644
 --- a/apps/desktop/webpack.base.js
 +++ b/apps/desktop/webpack.base.js
-@@ -1,6 +1,5 @@
+@@ -1,7 +1,6 @@
+ const fs = require("fs");
  const path = require("path");
  const webpack = require("webpack");
 -const { merge } = require("webpack-merge");
  const HtmlWebpackPlugin = require("html-webpack-plugin");
  const MiniCssExtractPlugin = require("mini-css-extract-plugin");
  const CopyWebpackPlugin = require("copy-webpack-plugin");
-@@ -173,7 +172,7 @@ module.exports.buildConfig = function buildConfig(params) {
-   const rendererConfig = {
+@@ -257,7 +256,7 @@ module.exports.buildConfig = function buildConfig(params) {
      name: "renderer",
      mode: NODE_ENV,
+     ...localSdkWatch,
 -    devtool: "source-map",
 +    devtool: false,
      target: "web",
      node: {
        __dirname: false,
-@@ -317,9 +316,6 @@ module.exports.buildConfig = function buildConfig(params) {
+@@ -403,9 +402,6 @@ module.exports.buildConfig = function buildConfig(params) {
          filename: "index.html",
          chunks: ["app/vendor", "app/main"],
        }),

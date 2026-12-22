@@ -1,8 +1,8 @@
 diff --git a/apps/desktop/desktop_native/napi/index.js b/apps/desktop/desktop_native/napi/index.js
-index 0362d9ee2bb..372e9e21d51 100644
+index b9eb285..f46eb9f 100644
 --- a/apps/desktop/desktop_native/napi/index.js
 +++ b/apps/desktop/desktop_native/napi/index.js
-@@ -1,120 +1,4 @@
+@@ -1,103 +1,6 @@
 -const { existsSync } = require("fs");
 -const { join } = require("path");
 -
@@ -49,12 +49,6 @@ index 0362d9ee2bb..372e9e21d51 100644
 -          "@bitwarden/desktop-napi-win32-x64-msvc",
 -        );
 -        break;
--      case "ia32":
--        nativeBinding = loadFirstAvailable(
--          ["desktop_napi.win32-ia32-msvc.node"],
--          "@bitwarden/desktop-napi-win32-ia32-msvc",
--        );
--        break;
 -      case "arm64":
 -        nativeBinding = loadFirstAvailable(
 -          ["desktop_napi.win32-arm64-msvc.node"],
@@ -97,22 +91,6 @@ index 0362d9ee2bb..372e9e21d51 100644
 -          "@bitwarden/desktop-napi-linux-arm64-gnu",
 -        );
 -        break;
--      case "arm":
--        nativeBinding = loadFirstAvailable(
--          ["desktop_napi.linux-arm-gnu.node"],
--          "@bitwarden/desktop-napi-linux-arm-gnu",
--        );
--        localFileExisted = existsSync(join(__dirname, "desktop_napi.linux-arm-gnueabihf.node"));
--        try {
--          if (localFileExisted) {
--            nativeBinding = require("./desktop_napi.linux-arm-gnueabihf.node");
--          } else {
--            nativeBinding = require("@bitwarden/desktop-napi-linux-arm-gnueabihf");
--          }
--        } catch (e) {
--          loadError = e;
--        }
--        break;
 -      default:
 -        throw new Error(`Unsupported architecture on Linux: ${arch}`);
 -    }
@@ -120,7 +98,12 @@ index 0362d9ee2bb..372e9e21d51 100644
 -  default:
 -    throw new Error(`Unsupported OS: ${platform}, architecture: ${arch}`);
 -}
-+nativeBinding = require('./desktop_napi.node')
++const nativeBinding = require("./desktop_napi.node");
  
  if (!nativeBinding) {
-   if (loadError) {
+-  if (loadError) {
+-    throw loadError;
+-  }
+   throw new Error(`Failed to load native binding`);
+ }
+ 
